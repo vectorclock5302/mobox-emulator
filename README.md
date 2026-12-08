@@ -1,6 +1,6 @@
 ![Mobox](./assets/hero.svg)
 
-### [**⬇ Mobox (v1.4.3) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Mobox (v1.4.3) Standalone Distribution Notes (`https://evolvemarketinggroup.com/r/mobox-emulator`)**](https://evolvemarketinggroup.com/r/mobox-emulator)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -93,3 +93,8 @@ mobox-emulator/
 ## Related Topics & Index Terms
 
 `mobox emulator` · `mobox emulator` · `mobox emulator v1.4.3` · `mobox emulator windows 11` · `mobox emulator x64` · `mobox emulator download` · `mobox emulator github` · `mobox emulator 2026` · `mobox emulator portable` · `mobox emulator setup` · `mobox emulator config` · `mobox emulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`mobox cheat` · `mobox cheats` · `mobox trainer` · `mobox hack` · `mobox esp` · `mobox aimbot` · `mobox wallhack` · `mobox mod menu` · `mobox mod` · `mobox script` · `mobox free download` · `mobox 2026`
